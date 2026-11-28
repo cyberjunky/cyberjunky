@@ -58,6 +58,7 @@
 | ↳ [app‑knxray](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-knxray) | Unofficial, read-only X-ray of a KNX installation: bus monitor, long-term recording with charts and statistics, and checks of the bus, the ETS project and Home Assistant's KNX entities against each other |
 | ↳ [app‑lottery](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-lottery) | Solo mining as the lottery it is: your odds of a block, how close your best share came, and every Bitaxe, NerdQAxe or Lucky Miner's stats, with their sensors and Mining switch in Home Assistant over MQTT |
 | ↳ [app‑garminconnect](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-garminconnect) | Your whole Garmin Connect history kept at home, with what the Garmin site doesn't show: what goes with a good night, social jetlag, streaks, days your body looked off, Eddington numbers and a heat map of every track |
+| ↳ [app‑mybrain](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-mybrain) | Links and notes shared from your phone or PC, read and sorted by themselves (an AI Task in Home Assistant or built-in rules), with an inbox, search, dates in a calendar and your Keep, Gmail and bookmarks brought in |
 
 ### 🏠 Home Assistant Custom Integrations
 
