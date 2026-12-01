@@ -115,6 +115,7 @@
 |---------|-------------|
 | [ha‑garmin](https://github.com/cyberjunky/ha-garmin) | Python client for Garmin Connect API, designed for Home Assistant integration |
 | [python‑garminconnect](https://github.com/cyberjunky/python-garminconnect) | Python client for reading your Garmin Connect data |
+| [python‑ring](https://github.com/cyberjunky/python-ring) | Python client for Ring doorbells, cameras, chimes and intercoms, with the newer devices and smart detection (used by the Ring integration) |
 | [python‑fireservicerota](https://github.com/cyberjunky/python-fireservicerota) | Python client for talking to FireServiceRota/Brandweerrooster API |
 | [bitvavo‑aio](https://github.com/cyberjunky/bitvavo-aio) | Python client for crypto information from Bitvavo |
 | [python‑moving_intelligence‑ha](https://github.com/cyberjunky/python-moving_intelligence-ha) | Python client for Moving Intelligence Tracker |
