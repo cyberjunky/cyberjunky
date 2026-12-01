@@ -94,6 +94,7 @@
 |---------|-------------|
 | [ESP‑Miner‑LVXX](https://github.com/cyberjunky/ESP-Miner-LVXX) | Fixes for the Lucky Miner LV08 firmware: real idle power when paused, reliable pause/resume, regulator fault handling, WPA3 Wi-Fi ([releases](https://github.com/cyberjunky/ESP-Miner-LVXX/releases)) |
 | [ESP‑Miner‑NerdQAxePlus](https://github.com/cyberjunky/ESP-Miner-NerdQAxePlus) | Fixes for the NerdQAxe+ firmware: quiet fans when paused, silent fan 2 PWM, no web UI stalls, safer pool input and OTA handling ([releases](https://github.com/cyberjunky/ESP-Miner-NerdQAxePlus/releases)) |
+| [nerd‑os‑rs](https://github.com/cyberjunky/nerd-os-rs) | NerdOS, the Rust successor of the NerdQAxe firmware, with fixes: fans that stop while paused (pause and resume in seconds, no reboot) and a safe pool difficulty ([releases](https://github.com/cyberjunky/nerd-os-rs/releases)) |
 
 ### 🔌 ESPHome Firmware
 
