@@ -59,6 +59,7 @@
 | ↳ [app‑lottery](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-lottery) | Solo mining as the lottery it is: your odds of a block, how close your best share came, and every Bitaxe, NerdQAxe or Lucky Miner's stats, with their sensors and Mining switch in Home Assistant over MQTT |
 | ↳ [app‑garminconnect](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-garminconnect) | Your whole Garmin Connect history kept at home, with what the Garmin site doesn't show: what goes with a good night, social jetlag, streaks, days your body looked off, Eddington numbers and a heat map of every track |
 | ↳ [app‑mybrain](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-mybrain) | Your second brain for links and notes: share from your phone or save with the Edge/Chrome extension, and each one is read, gets its picture and is sorted by itself (an AI Task in Home Assistant or built-in rules), never saved twice; an inbox, search, dates in a calendar, CSV export, and your Keep, Gmail and bookmarks brought in |
+| ↳ [app‑rewind](https://github.com/cyberjunky/home-assistant-apps/tree/main/app-rewind) | A recorder for your doorbell and cameras: every ding and motion from Ring and EZVIZ kept as a clip, with a timeline per camera, a searchable library, history and battery charts, and notifications with the picture |
 
 ### 🏠 Home Assistant Custom Integrations
 
@@ -81,6 +82,8 @@
 | [home‑assistant‑moving_intelligence](https://github.com/cyberjunky/home-assistant-moving_intelligence) | Moving Intelligence Tracker |
 | [home‑assistant‑mikrotik](https://github.com/cyberjunky/home-assistant-mikrotik) | MikroTik routers, switches and access points: devices with the switch port or access point they are on, ports and Wi-Fi |
 | [home‑assistant‑netgear](https://github.com/cyberjunky/home-assistant-netgear) | NETGEAR Plus switches: every port with its link, speed and traffic, PoE per port, front panel LEDs and restart |
+| [home‑assistant‑deepseek](https://github.com/cyberjunky/home-assistant-deepseek) | DeepSeek in Home Assistant through DeepSeek's own API: a conversation agent for Assist, an AI Task for structured data, and the account balance |
+| [home‑assistant‑ezviz](https://github.com/cyberjunky/home-assistant-ezviz) | EZVIZ cameras on the newer pyezvizapi, with a service that saves an event's clip from the camera's own storage (used by the Rewind app) |
 
 ### ⛏️ Miner Firmware
 
