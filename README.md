@@ -111,6 +111,12 @@
 |---------|-------------|
 | [MNTD‑LoRa‑Repeater](https://github.com/cyberjunky/MNTD-LoRa-Repeater) | MNTD Goldspot repurposed as LoRaWAN gateway and Meshtastic repeater |
 
+### 🪟 Windows Apps
+
+| Project | Description |
+|---------|-------------|
+| [parachute](https://github.com/cyberjunky/parachute) | Native Windows client for Proxmox Backup Server: scheduled file backups with Volume Shadow Copy, fast incremental runs, browse and restore from any snapshot, a notification area icon, and a backup service that runs without anyone logged in ([releases](https://github.com/cyberjunky/parachute/releases)) |
+
 ### 🐍 Python Packages
 
 | Project | Description |
