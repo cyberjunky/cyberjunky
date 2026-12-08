@@ -87,6 +87,7 @@
 | [home‑assistant‑deepseek](https://github.com/cyberjunky/home-assistant-deepseek) | DeepSeek in Home Assistant through DeepSeek's own API: a conversation agent for Assist, an AI Task for structured data, and the account balance |
 | [home‑assistant‑ezviz](https://github.com/cyberjunky/home-assistant-ezviz) | EZVIZ cameras on the newer pyezvizapi, with a service that saves an event's clip from the camera's own storage (used by the Rewind app) |
 | [home‑assistant‑ring](https://github.com/cyberjunky/home-assistant-ring) | Ring with newer doorbells and cameras recognised, smart detection on motion (person, vehicle, package), motion snooze and chime do-not-disturb, replacing the built-in integration |
+| [home‑assistant‑proxmox‑backup](https://github.com/cyberjunky/home-assistant-proxmox-backup) | Home Assistant backups on a Proxmox Backup Server: a backup location that stores only what changed, verified snapshots, and restores of single parts or the whole machine |
 
 ### ⛏️ Miner Firmware
 
@@ -124,6 +125,7 @@
 | [ha‑garmin](https://github.com/cyberjunky/ha-garmin) | Python client for Garmin Connect API, designed for Home Assistant integration |
 | [python‑garminconnect](https://github.com/cyberjunky/python-garminconnect) | Python client for reading your Garmin Connect data |
 | [python‑ring](https://github.com/cyberjunky/python-ring) | Python client for Ring doorbells, cameras, chimes and intercoms, with the newer devices and smart detection (used by the Ring integration) |
+| [python‑aiopbs](https://github.com/cyberjunky/python-aiopbs) | Asyncio client for Proxmox Backup Server: back up and restore streams with PBS's own backup protocol, no proxmox-backup-client needed (used by the Proxmox Backup Server integration) |
 | [python‑fireservicerota](https://github.com/cyberjunky/python-fireservicerota) | Python client for talking to FireServiceRota/Brandweerrooster API |
 | [bitvavo‑aio](https://github.com/cyberjunky/bitvavo-aio) | Python client for crypto information from Bitvavo |
 | [python‑moving_intelligence‑ha](https://github.com/cyberjunky/python-moving_intelligence-ha) | Python client for Moving Intelligence Tracker |
