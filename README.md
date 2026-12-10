@@ -117,6 +117,7 @@
 | Project | Description |
 |---------|-------------|
 | [parachute](https://github.com/cyberjunky/parachute) | Native Windows client for Proxmox Backup Server: scheduled file backups with Volume Shadow Copy, fast incremental runs, browse and restore from any snapshot, a notification area icon, and a backup service that runs without anyone logged in ([releases](https://github.com/cyberjunky/parachute/releases)) |
+| [conduit](https://github.com/cyberjunky/conduit) | Windows 11 client for OpenVPN, replacing the classic OpenVPN GUI: live throughput charts, traffic statistics per day and profile, sign-in prompts including SSO and challenges, a notification area icon, and a one-click install of OpenVPN itself; no administrator rights needed ([releases](https://github.com/cyberjunky/conduit/releases)) |
 
 ### 🐍 Python Packages
 
