@@ -119,6 +119,7 @@
 | [parachute](https://github.com/cyberjunky/parachute) | Native Windows client for Proxmox Backup Server: scheduled file backups with Volume Shadow Copy, fast incremental runs, browse and restore from any snapshot, a notification area icon, and a backup service that runs without anyone logged in ([releases](https://github.com/cyberjunky/parachute/releases)) |
 | [conduit](https://github.com/cyberjunky/conduit) | Windows 11 client for OpenVPN, replacing the classic OpenVPN GUI: live throughput charts, traffic statistics per day and profile, sign-in prompts including SSO and challenges, a notification area icon, and a one-click install of OpenVPN itself; no administrator rights needed ([releases](https://github.com/cyberjunky/conduit/releases)) |
 | [jettison](https://github.com/cyberjunky/jettison) | Disk and registry cleaner for Windows 10 and 11: temporary files, caches, unused Docker images and volumes, leftovers of removed programs and dead registry entries; leftovers and registry entries are backed up first, so you can restore a single item or a whole cleanup ([releases](https://github.com/cyberjunky/jettison/releases)) |
+| [sidestep](https://github.com/cyberjunky/sidestep) | One mouse and keyboard for all your Windows PCs, without a KVM switch: go over the edge of the screen or press a hotkey, arrange the PCs by dragging, a shared clipboard for text and pictures, pairing with a six-digit code and encrypted connections ([releases](https://github.com/cyberjunky/sidestep/releases)) |
 
 ### 🐍 Python Packages
 
