@@ -105,6 +105,7 @@
 | [esp‑home](https://github.com/cyberjunky/esp-home) | My collection of ESPHome projects: new firmware for existing gadgets and sensors, so they show up in Home Assistant |
 | ↳ [omgevingsmonitor](https://github.com/cyberjunky/esp-home/tree/main/omgevingsmonitor) | Lean firmware for De Omgevingsmonitor (WoTS 2024): solar-powered through the winter, VOC, sound in dB(A), temperature, humidity and battery life in Home Assistant |
 | ↳ [operame](https://github.com/cyberjunky/esp-home/tree/main/operame) | Operame CO2 monitor *(coming soon)* |
+| [geigercounter](https://github.com/cyberjunky/geigercounter) | Firmware for the RH Electronics Geiger counter kit on a Wemos D1 mini: dose rate, averages, accumulated dose and tube fault detection in Home Assistant, with a dashboard card |
 
 ### 📻 LoRa & Mesh
 
